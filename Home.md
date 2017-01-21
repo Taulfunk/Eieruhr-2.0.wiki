@@ -1,2 +1,2 @@
 Welcome to the Eieruhr-2.0 wiki!
-Für eventuell anfallende Skizzen
+Für eventuell anfallende Dateien
